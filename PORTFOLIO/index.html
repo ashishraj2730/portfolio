@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashish Raj | Developer & Cybersecurity Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-prism">
+                <div class="prism-face"></div>
+                <div class="prism-face"></div>
+                <div class="prism-face"></div>
+            </div>
+            <div style="color: var(--accent-purple); font-size: 18px; text-transform: uppercase; letter-spacing: 3px;">
+                Initializing Portfolio...
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <div class="logo-prism">
+                        <div class="prism-shape"></div>
+                    </div>
+                </div>
+                <span class="logo-text">
+                    <span class="prism">ASHISH</span>
+                    <span class="flux">RAJ</span>
+                </span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#stats" class="nav-link">Stats</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="carousel-container">
+            <div class="carousel" id="carousel"></div>
+
+            <div class="carousel-controls">
+                <button class="carousel-btn" id="prevBtn">‹</button>
+                <button class="carousel-btn" id="nextBtn">›</button>
+            </div>
+
+            <div class="carousel-indicators" id="indicators"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="philosophy-section" id="about">
+        <div class="philosophy-container">
+            <div class="prism-line"></div>
+
+            <h2 class="philosophy-headline">
+                Turning Code<br>Into Secure Reality
+            </h2>
+
+            <p class="philosophy-subheading">
+                I’m Ashish Raj, a developer and cybersecurity student passionate about building
+                modern web applications with a strong focus on security, performance,
+                and clean design.
+            </p>
+
+            <div class="philosophy-pillars">
+                <div class="pillar">
+                    <div class="pillar-icon">💻</div>
+                    <h3 class="pillar-title">Development</h3>
+                    <p class="pillar-description">
+                        Building responsive, scalable web applications using modern frontend
+                        and backend technologies.
+                    </p>
+                </div>
+
+                <div class="pillar">
+                    <div class="pillar-icon">🛡️</div>
+                    <h3 class="pillar-title">Cybersecurity</h3>
+                    <p class="pillar-description">
+                        Hands-on experience with web vulnerabilities, secure authentication,
+                        and OWASP-based security practices.
+                    </p>
+                </div>
+
+                <div class="pillar">
+                    <div class="pillar-icon">📈</div>
+                    <h3 class="pillar-title">Continuous Learning</h3>
+                    <p class="pillar-description">
+                        Constantly improving through projects, labs, and real-world problem solving.
+                    </p>
+                </div>
+            </div>
+
+            <div class="philosophy-particles" id="particles"></div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section" id="stats">
+        <div class="section-header">
+            <h2 class="section-title">My Journey</h2>
+            <p class="section-subtitle">Learning, building, and securing applications</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">🚀</div>
+                <div class="stat-number" data-target="5">5+</div>
+                <div class="stat-label">Projects Built</div>
+                <p class="stat-description">Personal and academic projects across web development and security.</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">⏱️</div>
+                <div class="stat-number" data-target="300">100+</div>
+                <div class="stat-label">Coding Hours</div>
+                <p class="stat-description">Consistent hands-on coding and practice.</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🔐</div>
+                <div class="stat-number" data-target="10">10+</div>
+                <div class="stat-label">Security Labs</div>
+                <p class="stat-description">Worked on OWASP labs and security testing exercises.</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">💡</div>
+                <div class="stat-number" data-target="15">10+</div>
+                <div class="stat-label">GitHub Commits</div>
+                <p class="stat-description">Active learning and version control practice.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section (UNCHANGED STRUCTURE) -->
+    <section class="skills-section" id="skills">
+        <div class="skills-container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Skills</h2>
+                <p class="section-subtitle">Tools and technologies I work with</p>
+            </div>
+
+            <div class="skill-categories">
+                <div class="category-tab active" data-category="all">All Skills</div>
+                <div class="category-tab" data-category="frontend">Frontend</div>
+                <div class="category-tab" data-category="backend">Backend</div>
+                <div class="category-tab" data-category="cloud">Tools</div>
+                <div class="category-tab" data-category="emerging">Security</div>
+            </div>
+
+            <div class="skills-hexagon-grid" id="skillsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="section-header">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">Let’s connect and build something great</p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h4>Location</h4>
+                        <p>India</p>
+                    </div>
+                </div>
+
+                <a href="mailto:ashishraj.dev@gmail.com" class="info-item">
+                    <div class="info-icon">📧</div>
+                    <div class="info-text">
+                        <h4>Email</h4>
+                        <p>ashishraj.dev@gmail.com</p>
+                    </div>
+                </a>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bottom">
+            <div class="copyright">
+                © 2026 Ashish Raj. All rights reserved.
+            </div>
+            <div class="footer-credits">
+                Template by <a href="https://templatemo.com" target="_blank">TemplateMo</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="demo.js"></script>
+</body>
+
+</html>
